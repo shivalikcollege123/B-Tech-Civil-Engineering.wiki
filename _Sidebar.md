@@ -1,0 +1,3 @@
+* [CIVIL ENGINEERING](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/civil-engineering/)
+* [B.TECH CIVIL ENGINEERING](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/civil-engineering/b-tech-civil-engineering/)
+* [DIPLOMA / POLYTECHNIC – CIVIL ENGINEERING](https://shivalikcollege.edu.in/course/academics/shivalik-college-of-engineering/civil-engineering/diploma-polytechnic-civil-engineering/)
